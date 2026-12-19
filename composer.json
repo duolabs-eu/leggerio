@@ -1,0 +1,24 @@
+{
+    "name": "duolabs/leggerio",
+    "description": "Leggerio page-speed service for Magento 2: the connector and the Page Speed report, with the Duo Labs base module.",
+    "type": "metapackage",
+    "keywords": ["magento", "magento2", "page speed", "core web vitals", "leggerio"],
+    "homepage": "https://leggerio.com",
+    "license": "proprietary",
+    "version": "0.1.0",
+    "authors": [
+        {
+            "name": "Duo Labs",
+            "email": "info@duolabs.eu"
+        }
+    ],
+    "support": {
+        "email": "info@duolabs.eu",
+        "docs": "https://leggerio.com/docs/install"
+    },
+    "require": {
+        "duolabs/module-base": ">=0.1.3 <1.0",
+        "duolabs/module-leggerio-connector": ">=0.8.8 <1.0",
+        "duolabs/module-leggerio-reports": ">=0.7.9 <1.0"
+    }
+}
