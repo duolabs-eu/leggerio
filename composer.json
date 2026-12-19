@@ -5,7 +5,7 @@
     "keywords": ["magento", "magento2", "page speed", "core web vitals", "leggerio"],
     "homepage": "https://leggerio.com",
     "license": "proprietary",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "authors": [
         {
             "name": "Duo Labs",
@@ -18,7 +18,7 @@
     },
     "require": {
         "duolabs/module-base": ">=0.1.3 <1.0",
-        "duolabs/module-leggerio-connector": ">=0.8.8 <1.0",
+        "duolabs/module-leggerio-connector": ">=0.8.9 <1.0",
         "duolabs/module-leggerio-reports": ">=0.7.9 <1.0"
     }
 }
